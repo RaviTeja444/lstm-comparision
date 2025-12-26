@@ -1,0 +1,8 @@
+method,model,params,size_kb,train_time_s,epochs,inference_ms,mape,mape_std,sparsity,note
+Architecture,LSTM-64,16961,66.25,221.1,98.0,0.26,15.92,0.1,,
+Architecture,LSTM-32,4385,17.13,130.1,98.0,0.256,16.22,0.09,,
+Architecture,LSTM-16,1169,4.57,94.5,89.0,0.269,16.74,0.46,,
+Pruning,Pruned-30%,4385,11.99,213.9,,0.269,16.04,0.09,30.0,
+Pruning,Pruned-50%,4385,8.56,1185.2,,0.256,16.2,0.08,50.0,
+Pruning,Pruned-70%,4385,5.14,1801.7,,0.259,16.84,0.16,70.0,
+Quantization,INT8,4385,4.28,126.8,,0.251,16.21,0.22,,FP32 baseline: 16.30%
